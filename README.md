@@ -1,4 +1,4 @@
-## Abstract Media Intelligence Platform
+## Abstract Intelligence Platform
 
 A unified system for transforming raw media — **documents, images, and video** — into **structured, searchable, and SEO-optimized data**.
 
